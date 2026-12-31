@@ -2,7 +2,7 @@
 
 # Connor, 16
 
-**AI/ML and full-stack engineer from Vancouver.**
+**AI/ML and full-stack engineer from Canada.**
 
 RAG system ranked #1 by Google Canada · Audio ML for Suno AI · TKS Innovator
 
