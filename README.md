@@ -1,13 +1,4 @@
-<div align="center">
+16, building small-hardware ML and evals in BC.
 
-# Connor, 16
-
-**AI/ML and full-stack engineer from Canada.**
-
-RAG system ranked #1 by Google Canada · Audio ML for Suno AI · TKS Innovator
-
-`Python` `TypeScript` `Rust` `PyTorch` `Next.js` `Docker`
-
-[![Portfolio](https://img.shields.io/badge/connork.com-000?style=for-the-badge&logo=safari&logoColor=white)](https://connork.com)
-
-</div>
+- [calclm](https://github.com/cwklurks/calclm) — 3.7M ternary LLM running on a TI-84 Plus CE (48 MHz eZ80, ~150 KB RAM, 0.67 tok/s)
+- merged evals & tooling PRs in [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai/pulls?q=is:pr+is:merged+author:cwklurks) and [huggingface/datasets](https://github.com/huggingface/datasets/pulls?q=is:pr+is:merged+author:cwklurks)
